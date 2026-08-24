@@ -32,7 +32,7 @@ Voici un des grands principes du développement :
 
 > **ÉVITE DE TE RÉPÉTER (D.R.Y : Don't Repeat Yourself)**
 
-![This Is Not The DRY You Are Looking For](https://miro.medium.com/max/1314/1*ltRksgd76i9FGLlMNMvmMw.gif)
+![](https://miro.medium.com/max/1314/1*ltRksgd76i9FGLlMNMvmMw.gif)
 
 Cela signifie que tu ne devrais pas écrire un bout de code qui fait sensiblement la même chose à plusieurs endroits différents.
 
@@ -43,11 +43,11 @@ En fait, **tu as déjà utilisé des fonctions**. Rappelle-toi des ressources pr
 
 **C'est parti !**
 
-![Function photo](images/function-photo.png)
+![](images/function-photo.png)
 
 ## Créer une fonction
 
-![Lego](images/lego.png)
+![](images/lego.png)
 
 Pour **déclarer une fonction**, tu peux utiliser le mot clé `function` suivi du nom de la fonction.
 
@@ -75,7 +75,7 @@ Les paramètres sont des **données** que la fonction va prendre en entrée. Ces
 
 Voici un exemple :
 
-![image](images/parameters.png)
+![](images/parameters.png)
 
 Dans cet exemple, on a créé une **fonction** nommée `sayHello` qui accepte une donnée nommée `name` en **paramètre**.
 
@@ -175,7 +175,7 @@ Sachant tout cela, nous pouvons créer et appeler des fonctions dans nos projets
 
 ## Fonctions fléchées
 
-![image](images/arrow-function.png)
+![](images/arrow-function.png)
 
 Les fonctions fléchées sont une autre façon de créer des fonctions. Voici à quoi ressemble la syntaxe :
 
@@ -224,14 +224,14 @@ const sum = (a, b) => a + b;
 
 La section "fonction" de la documentation officielle MDN, une référence !
 
-[Lien vers la ressource](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
+[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
 {:.alert-info}
 
 **Codeburst.io - JavaScript Functions — Understanding The Basics**
 
 Un article super qui explique ce que sont les fonctions en Javascript
 
-[Lien vers la ressource](https://codeburst.io/javascript-functions-understanding-the-basics-207dbf42ed99)
+[https://codeburst.io/javascript-functions-understanding-the-basics-207dbf42ed99](https://codeburst.io/javascript-functions-understanding-the-basics-207dbf42ed99)
 {:.alert-info}
 
 Une vidéo géniale sur les fonctions :
